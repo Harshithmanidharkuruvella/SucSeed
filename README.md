@@ -20,3 +20,8 @@ One-page site for the investment memo. Three.js, GSAP, Lenis and custom GLSL sha
 - Sections without a recording use Kokoro, an open AI voice that runs on this computer. Set it up with
   `npm install` inside `voice/kokoro`; the first run downloads the model (about 310 MB). Pick a voice
   with `VOICE=am_michael npm run voice`. Once all are recorded, remove the "AI voice" line in the sources at the bottom of `index.html`.
+
+## Live site
+
+https://harshithmanidharkuruvella.github.io/SucSeed/ is served from the `gh-pages` branch, which holds
+the contents of `dist/`. After a change, run `npm run build` and push the new `dist/` to that branch.
