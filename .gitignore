@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+.claude/
+voice/kokoro/model/
+voice/kokoro/lines/
+voice/samples/
+voice/my-recordings/*
+!voice/my-recordings/.gitkeep

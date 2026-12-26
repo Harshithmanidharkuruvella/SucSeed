@@ -1,0 +1,290 @@
+[
+ {
+  "id": "01-opening",
+  "title": "The idea",
+  "lines": [
+   {
+    "text": "Welcome. This is an investment memo by Harshith Manidhar Kuruvella.",
+    "hero": 0
+   },
+   {
+    "text": "It answers one question. Where should we invest in AI agents?",
+    "hero": 0
+   },
+   {
+    "text": "An AI agent is software that does a task for you, from start to finish.",
+    "hero": 0
+   },
+   {
+    "text": "Each line here is an action that an agent wants to take.",
+    "hero": 0.3
+   },
+   {
+    "text": "Most actions are safe. Some are not.",
+    "hero": 0.56
+   },
+   {
+    "text": "So companies need a gate. It checks every action, and it stops the risky ones.",
+    "hero": 0.86
+   },
+   {
+    "text": "We call that gate the control layer. That is where we should invest.",
+    "hero": 0.92
+   }
+  ]
+ },
+ {
+  "id": "02-shift",
+  "title": "What is changing",
+  "lines": [
+   {
+    "text": "First, what is changing?",
+    "to": "#shift .half:first-child"
+   },
+   {
+    "text": "Until now, companies used copilots. A copilot gives a suggestion, and a person checks it.",
+    "to": "#shift .half:first-child"
+   },
+   {
+    "text": "An agent is different. It finishes the whole job by itself.",
+    "to": "#shift .cobalt"
+   },
+   {
+    "text": "In a McKinsey survey, 40% of the largest companies say they are scaling agents. One year ago, it was 27%.",
+    "say": "In a McKinsey survey, forty percent of the largest companies say they are scaling agents. One year ago, it was twenty seven percent.",
+    "to": "#shift .cobalt"
+   }
+  ]
+ },
+ {
+  "id": "03-why-now",
+  "title": "The problem",
+  "lines": [
+   {
+    "text": "But there is a problem. Small mistakes add up.",
+    "to": "#why"
+   },
+   {
+    "text": "Imagine a job with fifty steps. The agent gets each step right 95% of the time.",
+    "say": "Imagine a job with fifty steps. The agent gets each step right ninety five percent of the time.",
+    "to": ".chartrow",
+    "act": "steps"
+   },
+   {
+    "text": "That sounds good. But the whole job succeeds only 8% of the time.",
+    "say": "That sounds good. But the whole job succeeds only eight percent of the time.",
+    "to": ".chartrow"
+   },
+   {
+    "text": "This is why companies cannot simply trust an agent. They need control.",
+    "to": ".chartrow"
+   }
+  ]
+ },
+ {
+  "id": "04-pilots",
+  "title": "The pilot test",
+  "lines": [
+   {
+    "text": "Next, how do we know if a company is really using agents, and not just testing them?",
+    "to": "#pilot",
+    "act": "gates0"
+   },
+   {
+    "text": "We ask five questions.",
+    "to": "#gatelist",
+    "act": "gates0"
+   },
+   {
+    "text": "One. Is there a budget?",
+    "to": "#gatelist",
+    "act": "gates1"
+   },
+   {
+    "text": "Two. Did they measure the old way first?",
+    "to": "#gatelist",
+    "act": "gates2"
+   },
+   {
+    "text": "Three. Does it work in the real system?",
+    "to": "#gatelist",
+    "act": "gates3"
+   },
+   {
+    "text": "Four. Does it need less help each month?",
+    "to": "#gatelist",
+    "act": "gates4"
+   },
+   {
+    "text": "Five. Is the price agreed?",
+    "to": "#gatelist",
+    "act": "gates5"
+   },
+   {
+    "text": "The answer must be yes to at least four. And the price must always be agreed.",
+    "to": "#gatelist"
+   },
+   {
+    "text": "A good rollout takes sixty days.",
+    "to": ".stairs"
+   },
+   {
+    "text": "The agent starts by only suggesting. Then it acts with approval.",
+    "to": ".stairs"
+   },
+   {
+    "text": "Then it works alone, on low-risk tasks.",
+    "to": ".stairs"
+   }
+  ]
+ },
+ {
+  "id": "05-market",
+  "title": "Where to invest",
+  "lines": [
+   {
+    "text": "Now, where is the best place to invest? The market has four layers.",
+    "to": ".layers"
+   },
+   {
+    "text": "Tools for building agents are hard to charge for. Monitoring tools are already being bought by big companies.",
+    "to": ".layers"
+   },
+   {
+    "text": "The best layer is this one. It decides what each agent is allowed to do.",
+    "to": ".layer.hot"
+   },
+   {
+    "text": "Every action must pass through it. So it is hard to remove.",
+    "to": ".layer.hot"
+   }
+  ]
+ },
+ {
+  "id": "06-pick",
+  "title": "The company",
+  "lines": [
+   {
+    "text": "In this layer, our first choice is a company called Archestra.",
+    "to": "#pick .first"
+   },
+   {
+    "text": "It controls which tools and data an agent can use.",
+    "to": "#pick .first"
+   },
+   {
+    "text": "Customers run it on their own systems. That suits banks, because their data stays inside.",
+    "to": "#pick .first dl"
+   },
+   {
+    "text": "There is one main worry. We do not know its revenue, so we must check that first.",
+    "to": "#pick .first dl"
+   }
+  ]
+ },
+ {
+  "id": "07-risks",
+  "title": "The risks",
+  "lines": [
+   {
+    "text": "What could go wrong with agents? Three things.",
+    "to": "#risks"
+   },
+   {
+    "text": "One. An attacker tricks the agent.",
+    "to": "#risks"
+   },
+   {
+    "text": "Two. The agent makes a confident mistake.",
+    "to": "#risks"
+   },
+   {
+    "text": "Three. The cost runs out of control.",
+    "to": "#risks"
+   },
+   {
+    "text": "The answer to all three is clear limits, set outside the AI model.",
+    "to": ".risks .own"
+   }
+  ]
+ },
+ {
+  "id": "08-deals",
+  "title": "The buyers",
+  "lines": [
+   {
+    "text": "Will anyone buy a company like this? Yes. It is already happening.",
+    "to": ".bars"
+   },
+   {
+    "text": "In 2026, Cyera bought a company called Oasis for about $1 billion.",
+    "say": "In twenty twenty six, Cyera bought a company called Oasis, for about one billion dollars.",
+    "to": ".bars"
+   },
+   {
+    "text": "But Portkey, which was closer to a single feature, sold for only $117 million.",
+    "say": "But Portkey, which was closer to a single feature, sold for only one hundred and seventeen million dollars.",
+    "to": ".bars"
+   }
+  ]
+ },
+ {
+  "id": "09-returns",
+  "title": "The returns",
+  "lines": [
+   {
+    "text": "So, could we make money? Look at these dots. Each one is a possible future.",
+    "to": "#dots",
+    "act": "post60"
+   },
+   {
+    "text": "We assume that half of them fail. That is the orange group.",
+    "to": "#dots",
+    "act": "post60"
+   },
+   {
+    "text": "If the company is valued at $60 million, we expect to get back 3.6 times our money.",
+    "say": "If the company is valued at sixty million dollars, we expect to get back three point six times our money.",
+    "to": ".panel",
+    "act": "post60"
+   },
+   {
+    "text": "At $100 million, we get back only 2.2 times.",
+    "say": "At one hundred million dollars, we get back only two point two times.",
+    "to": ".panel",
+    "act": "post100"
+   },
+   {
+    "text": "We want at least three times. So above $72 million, we say no.",
+    "say": "We want at least three times. So above seventy two million dollars, we say no.",
+    "to": ".panel",
+    "act": "post72"
+   }
+  ]
+ },
+ {
+  "id": "10-ask",
+  "title": "The decision",
+  "lines": [
+   {
+    "text": "So here is what we ask for. Let us study Archestra closely.",
+    "to": "#ask h2",
+    "act": "post60"
+   },
+   {
+    "text": "If the checks go well, we invest up to $12 million, for 20% of the company.",
+    "say": "If the checks go well, we invest up to twelve million dollars, for twenty percent of the company.",
+    "to": "#ask h2",
+    "act": "post60"
+   },
+   {
+    "text": "Remember one thing. Many companies will build agents. The lasting value is in controlling them.",
+    "to": "#ask h2"
+   },
+   {
+    "text": "Thank you for listening.",
+    "to": "#ask h2"
+   }
+  ]
+ }
+]

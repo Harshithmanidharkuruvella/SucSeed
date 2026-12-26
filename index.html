@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Back the control layer, not the agent</title>
+<meta name="description" content="An investment thesis on the AI-native stack: why lasting value sits in the layer that controls what AI agents may do.">
+<meta name="theme-color" content="#0B1513">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<a class="skip" href="#shift">Skip to the thesis</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header class="nav top">
+  <a class="brand" href="#top" aria-label="Control layer, back to top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M0 9C8 9 8 21 17 21M0 21C8 21 8 9 17 9" fill="none" stroke="#FF6A33" stroke-width="2.5"/><rect x="17" y="3" width="3" height="26" fill="currentColor"/><path d="M20 9h12M20 21h12" stroke="currentColor" stroke-width="2.5"/></svg></a>
+  <nav aria-label="Sections">
+    <a href="#why">Why now</a><a href="#market">Market</a><a href="#pick">The pick</a><a href="#returns">Returns</a>
+  </nav>
+  <button type="button" class="btn line listen" data-tour>Listen</button>
+  <a class="btn" href="./deck.pdf" download="Control-layer-investment-memo.pdf">Download deck</a>
+</header>
+
+<main id="top">
+<section class="hero" id="hero" aria-label="Introduction">
+  <div class="stage">
+    <div class="beat b0">
+      <h1>Back the control layer, not the agent</h1>
+      <p>Agents are easy to build and hard to trust. Lasting value sits in the layer that decides what an agent may do, runs the action and keeps the record.</p>
+      <p class="by">Investment memo by Harshith Manidhar Kuruvella, December 2026</p>
+      <p><button type="button" class="btn hot" data-tour><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l14 8-14 8z"/></svg>Hear it in 4 minutes</button></p>
+    </div>
+    <div class="beat b1"><p class="say">Every line here is something an AI agent wants to do.</p></div>
+    <div class="beat b2"><p class="say">Most are safe. <span class="or">Some are not.</span></p></div>
+    <div class="beat b3"><p class="say">The control layer decides what gets through.</p></div>
+  </div>
+</section>
+
+<section class="shift pale" id="shift">
+  <div class="half">
+    <h2>Budgets are moving from software seats to finished work</h2>
+    <h3>Copilot: human in the loop</h3>
+    <p class="mut">The work stops for a person at every step.</p>
+    <svg class="flow" viewBox="0 0 760 90" role="img" aria-label="Five steps with a person checking between each one"><path d="M0 45H760" /><g class="sq"><rect x="44" y="29" width="32" height="32"/><rect x="204" y="29" width="32" height="32"/><rect x="364" y="29" width="32" height="32"/><rect x="524" y="29" width="32" height="32"/><rect x="684" y="29" width="32" height="32"/></g><g class="ci"><circle cx="140" cy="45" r="22"/><circle cx="300" cy="45" r="22"/><circle cx="460" cy="45" r="22"/><circle cx="620" cy="45" r="22"/></g></svg>
+    <dl><div><dt>Budget</dt><dd>Software, per user</dd></div><div><dt>Unit of work</dt><dd>One suggestion</dd></div><div><dt>When it fails</dt><dd>A bad draft, caught early</dd></div></dl>
+  </div>
+  <div class="half cobalt">
+    <p class="giant"><span data-count="40" data-from="27">40</span>%</p>
+    <p class="lead">of respondents at $1B+ companies say they are scaling agents, up from 27% a year earlier. Yet only 37% of all respondents credit AI with any effect on earnings.</p>
+    <h3>Agent: human on the loop</h3>
+    <p class="mut">The work runs through. One person oversees it.</p>
+    <svg class="flow" viewBox="0 0 760 90" role="img" aria-label="Five steps that run through without stopping"><path d="M0 45H760" /><g class="sq"><rect x="44" y="29" width="32" height="32"/><rect x="204" y="29" width="32" height="32"/><rect x="364" y="29" width="32" height="32"/><rect x="524" y="29" width="32" height="32"/><rect x="684" y="29" width="32" height="32"/></g><circle class="runner" cx="0" cy="45" r="11"/></svg>
+    <dl><div><dt>Budget</dt><dd>Labour, per result</dd></div><div><dt>Unit of work</dt><dd>One finished task</dd></div><div><dt>When it fails</dt><dd>A wrong action, already taken</dd></div></dl>
+  </div>
+</section>
+
+<section class="why ink wrap" id="why">
+  <h2>Agents can now do the work. Small errors still sink long tasks.</h2>
+  <div class="chartrow">
+    <div class="chart">
+      <p class="mut">Chance of finishing a task with no error</p>
+      <svg id="decay" viewBox="0 0 1000 440" preserveAspectRatio="none" role="img" aria-label="Three curves of task success falling as steps increase"></svg>
+      <label class="range"><span>Steps in the task <b id="stepsOut">50</b></span><input id="steps" type="range" min="1" max="50" value="50"></label>
+    </div>
+    <ul class="ends" aria-live="polite">
+      <li><b id="e999">95%</b><span>99.9% reliable at each step</span></li>
+      <li class="sky"><b id="e99">61%</b><span>99% reliable at each step</span></li>
+      <li class="or"><b id="e95">8%</b><span>95% reliable at each step</span></li>
+    </ul>
+  </div>
+  <div class="cols3">
+    <div><h3>Reasoning</h3><p>Chain-of-thought lets agents plan, check and retry. The stated reasoning is still not a reliable audit trail.</p></div>
+    <div><h3>Memory</h3><p>Saved state lets work pause and resume across days. Stale or poisoned context can spread unseen.</p></div>
+    <div><h3>Tool use</h3><p>Function calling and MCP let agents act in real systems. Every tool is another permission to govern.</p></div>
+  </div>
+</section>
+
+<section class="gates pale wrap" id="pilot">
+  <div class="gatehead">
+    <h2>Five gates separate a real deployment from an endless pilot</h2>
+    <p class="lead">Think of an AI pilot you know. Switch on the gates it passes.</p>
+  </div>
+  <div class="gatelist" id="gatelist">
+    <button type="button" aria-pressed="false"><b>Budget owner</b><span>A line executive pays from an operating budget</span></button>
+    <button type="button" aria-pressed="false"><b>Baseline</b><span>Cost, time and errors measured before launch</span></button>
+    <button type="button" aria-pressed="false"><b>Live access</b><span>Writes to the real system, with security sign-off</span></button>
+    <button type="button" aria-pressed="false"><b>Rising autonomy</b><span>More tasks finish without a person each month</span></button>
+    <button type="button" aria-pressed="false" data-must><b>Paid conversion</b><span>Production price agreed before the pilot starts</span></button>
+  </div>
+  <p class="verdict" id="verdict" role="status"></p>
+</section>
+
+<section class="gtm cobalt wrap" id="gtm">
+  <h2>Sixty days from first workflow to paid production</h2>
+  <ol class="stairs">
+    <li><b>10</b><h3>Pick one workflow</h3><p>High volume, known cost. Sign the metric and the price.</p></li>
+    <li><b>30</b><h3>Run in shadow</h3><p>The agent proposes and people act. Compare on real cases.</p></li>
+    <li><b>45</b><h3>Act with approval</h3><p>The agent writes to live systems. People approve above a set value.</p></li>
+    <li><b>60</b><h3>Go on the loop</h3><p>Low-risk actions run alone. Finance confirms the saving.</p></li>
+  </ol>
+</section>
+
+<section class="market ink" id="market">
+  <div class="wrap"><h2>Monitoring is being bought up. Control over actions is still open.</h2></div>
+  <div class="layers">
+    <div class="layer"><div><h3>Build framework</h3><p>Defines steps, state and retries</p></div><ul><li class="solid">Mastra<small>independent</small></li></ul><p class="view">Open, but hard to charge for</p></div>
+    <div class="layer hot"><div><h3>Action and access</h3><p>Decides what each agent may do, runs it, records it</p></div><ul><li>Oasis<small>to Cyera</small></li><li>SGNL<small>to CrowdStrike</small></li><li>Zenity<small>to F5</small></li><li class="solid">Archestra<small>independent</small></li><li class="solid">Arcade<small>independent</small></li></ul><p class="view">Enter here</p></div>
+    <div class="layer"><div><h3>Gateway</h3><p>Routes and meters model traffic</p></div><ul><li>Portkey<small>to Palo Alto Networks</small></li><li>Helicone<small>to Mintlify</small></li></ul><p class="view or">Becoming a feature</p></div>
+    <div class="layer"><div><h3>Monitoring</h3><p>Tests agents and traces what they did</p></div><ul><li>Arize<small>to Dynatrace</small></li><li>Galileo<small>to Cisco</small></li><li>Langfuse<small>to ClickHouse</small></li><li>Promptfoo<small>to OpenAI</small></li><li>Traceloop<small>to ServiceNow</small></li></ul><p class="view or">Late to enter</p></div>
+  </div>
+</section>
+
+<section class="pick" id="pick">
+  <div class="first cobalt">
+    <p class="lead"><b>First choice: pursue the Series A</b></p>
+    <h2 class="name">Archestra</h2>
+    <p class="lead">Open-source, self-hosted platform that governs which tools and data an agent can reach.</p>
+    <dl><div><dt>Last round</dt><dd>$10M seed in June 2026, led by 20VC. $13.5M raised in total.</dd></div><div><dt>Traction</dt><dd>“Multiple” Fortune 500 firms in production and 3,800+ GitHub stars</dd></div><div><dt>Why it wins</dt><dd>Self-hosting suits banks and other buyers who cannot send data out</dd></div><div><dt>Main worry</dt><dd>Revenue is undisclosed, and the free version may be enough</dd></div></dl>
+  </div>
+  <div class="others pale">
+    <article><h3>Arcade.dev</h3><p class="mut">Track, and join only at a fair price</p><p>Authorises, runs and audits every agent action. Tool calls are up 25x in six months, but $72M raised points to a high entry price.</p></article>
+    <article><h3>Mastra</h3><p class="mut">Hold as an option</p><p>Open-source TypeScript framework with millions of downloads a month and $35M raised. Frameworks are easy to swap and hard to charge for.</p></article>
+    <article><h3>What makes this layer defensible</h3><p>Models are rented. If every action must pass through one layer, removing it stops the work. That moat breaks if Microsoft or Salesforce keep agents inside their own walls.</p></article>
+  </div>
+</section>
+
+<section class="price orange wrap" id="pricing">
+  <h2>Finish twice as many tasks and profit triples</h2>
+  <div class="twothree"><p><b>2x</b><span>completion rate</span></p><p><b class="wh">3x</b><span>gross profit</span></p></div>
+  <div class="cols3">
+    <div><h3>Per seat</h3><p>Revenue shrinks as agents cut the headcount that pays for seats.</p></div>
+    <div><h3>Per outcome</h3><p>Buyers love it, but the vendor pays for every failed attempt.</p></div>
+    <div><h3>What we would back</h3><p>A platform minimum plus a fee per governed action.</p></div>
+  </div>
+  <p class="note">Illustrative: one million tasks a year, $1.50 per finished task and $300K of fixed cost. Moving from 40% to 80% completion lifts gross profit from $300K to $900K.</p>
+</section>
+
+<section class="risks" id="risks">
+  <div class="wrap">
+    <h2>Three ways agents go wrong, and what stops each one</h2>
+    <div class="risk"><div><h3 class="or">Hijacked access</h3><p>Hidden text in an email steers an agent that holds broad permissions.</p></div><div><h3>Least access, checked every time</h3><p>Policy sits outside the model. Each agent has its own identity and a kill switch.</p></div></div>
+    <div class="risk"><div><h3 class="or">Hallucination in action</h3><p>A confident mistake becomes a refund, a deletion or a filed document.</p></div><div><h3>Limits by value and reversibility</h3><p>People approve above the limit. Actions can be undone.</p></div></div>
+    <div class="risk"><div><h3 class="or">Runaway cost, model churn</h3><p>Agents loop and burn tokens. A new model changes how they behave.</p></div><div><h3>Spend caps and a fixed test suite</h3><p>Small models do simple steps. No swap without a retest.</p></div></div>
+    <p class="lead own"><b>Our own risk is bundling.</b> Cloud and model vendors can give basic controls away, so we back companies whose customers run agents from several vendors.</p>
+  </div>
+</section>
+
+<section class="deals pale wrap" id="deals">
+  <h2>Buyers paid up to $1B in 2026. A single feature fetched $117M.</h2>
+  <ul class="bars">
+    <li style="--v:1"><i></i><b>Cyera buys Oasis</b><span>Access for non-human identities and agents</span><em>~$1B</em></li>
+    <li style="--v:.915"><i></i><b>Dynatrace buys Arize AI</b><span>Agent evaluation and open-source reach</span><em>$915M</em></li>
+    <li style="--v:.74"><i></i><b>CrowdStrike buys SGNL</b><span>Live access decisions for agents</span><em>~$740M</em></li>
+    <li style="--v:.7"><i></i><b>F5 buys Zenity</b><span>Runtime control for agents; not yet closed</span><em>~$700M</em></li>
+    <li class="small" style="--v:.117"><i></i><b>Palo Alto Networks buys Portkey</b><span>AI gateway for its security suite</span><em>$117M</em></li>
+  </ul>
+  <p class="lead">Buyers pay for a place in the live path of agent actions. Cisco, OpenAI and ClickHouse also bought in this space without disclosing a price.</p>
+</section>
+
+<section class="returns ink wrap" id="returns">
+  <div class="rhead"><h2>A thousand futures for one investment</h2>
+  <p class="lead">Each dot is one way this deal could end. Change the assumptions and see if you would still invest.</p></div>
+  <div class="sim">
+    <div class="futures"><canvas id="dots" role="img" aria-label="One thousand dots sorted into four outcomes"></canvas>
+      <ul class="bins" id="bins"><li><b></b><span>Fails</span><em></em></li><li><b></b><span>Sold as a feature, $117M</span><em></em></li><li><b></b><span>Sold as a platform, $915M</span><em></em></li><li><b></b><span>Stands alone at $3B</span><em></em></li></ul>
+    </div>
+    <div class="panel">
+      <div class="result" role="status"><p class="big" id="mult">3.6x</p><p id="call"></p></div>
+      <label class="range"><span>Entry valuation, post-money <b id="oPost"></b></span><input id="iPost" type="range" min="30" max="200" step="2" value="60"></label>
+      <label class="range"><span>Chance it fails <b id="oFail"></b></span><input id="iFail" type="range" min="20" max="80" step="1" value="50"></label>
+      <label class="range"><span>Chance it stands alone at $3B <b id="oLead"></b></span><input id="iLead" type="range" min="0" max="15" step="1" value="5"></label>
+      <label class="range"><span>Dilution before exit <b id="oDil"></b></span><input id="iDil" type="range" min="10" max="70" step="5" value="40"></label>
+      <dl><div><dt>Highest price for a 3x return</dt><dd id="oMax"></dd></div><div><dt>Return without the $3B case</dt><dd id="oNo"></dd></div></dl>
+      <button type="button" class="btn line" id="reset">Reset to our case</button>
+    </div>
+  </div>
+  <p class="note">The odds are our judgement, not data. Remaining odds are split 25 to 20 between the two sale outcomes. No liquidation preferences. No Archestra Series A has been announced that we could find.</p>
+</section>
+</main>
+
+<footer class="end" id="ask">
+  <div class="wrap">
+    <h2>Approve diligence on Archestra: up to $12M for 20%</h2>
+    <p class="lead">We need five paying customers that pass the five gates, revenue from the paid version, and use across two or more agent vendors. If large buyers settle for their cloud vendor’s bundled controls, we were wrong.</p>
+    <p><a class="btn hot" href="./deck.pdf" download="Control-layer-investment-memo.pdf">Download the 12-slide deck</a></p>
+    <details><summary>Sources and limits</summary>
+      <p>Survey figures: McKinsey State of AI 2026, read through <a href="https://oometa.ai/en/insights/mckinsey-state-of-ai-2026-scaling-vs-ebit">secondary coverage</a>. Reliability curves are our calculation and assume independent errors. Deals: <a href="https://www.techbanking.com/sector-reports/ai-infrastructure-ma-2026-year-in-review">Ascento Capital</a>, <a href="https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000023/panw-20260731.htm">Palo Alto Networks 10-K</a>, <a href="https://www.cyera.com/press-releases/cyera-completes-acquisition-of-oasis-security">Cyera</a>, <a href="https://www.investing.com/news/company-news/dynatrace-to-acquire-arize-for-915-million-in-cash-and-stock-93CH-4857123">Investing.com</a>, <a href="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/">SecurityWeek</a>. The SGNL price is from press reports. Companies: <a href="https://archestra.ai/blog/archestra-announces-10m-seed">Archestra</a>, <a href="https://www.arcade.dev/blog/arcade-series-a/">Arcade.dev</a>, <a href="https://mastra.ai/about">Mastra</a>. Traction is self-reported and unaudited. The tour uses an AI voice (Kokoro). Nothing here is investment advice.</p>
+    </details>
+  </div>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
