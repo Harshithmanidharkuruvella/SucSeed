@@ -120,3 +120,6 @@ details{border-top:2px solid #4a5f59;padding-top:10px;margin-top:40px}summary{cu
 }
 @media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}.hero{height:100svh}.b1,.b2,.b3{display:none}}
 .nav .listen{background:var(--ink)}.nav .listen:hover{background:#fff}
+.india{grid-column:1/-1;padding:clamp(40px,4.6vw,80px) var(--g);display:grid;gap:14px}.india .lead{max-width:62em}
+.sources{font-size:16px;line-height:1.5;color:#c6d2ce;max-width:78em;margin:6px 0 20px}.sources li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:4px 32px;padding:9px 0}.sources a{color:#fff}
+@media (max-width:900px){.sources li{grid-template-columns:minmax(0,1fr)}}
