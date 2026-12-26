@@ -146,12 +146,14 @@ if (!still) {
 const setGates = (n) => { gates.forEach((g, i) => g.setAttribute('aria-pressed', i < n)); judge(); };
 const setPost = (v) => { if (+I.post.value !== v) { I.post.value = v; model(); } };
 const ourCase = () => { I.post.value = 60; I.fail.value = 50; I.lead.value = 5; I.dil.value = 40; model(); };
+const small = matchMedia('(max-width:900px),(max-height:500px)');
 const tour = createTour({
   still,
   onLevel: (v) => gl?.voice(v),
   scrollTo(l, dockH) {
     const view = innerHeight - dockH; let y;
     if (l.hero != null) { const h = $('#hero'); y = l.hero * (h.offsetHeight - innerHeight); }
+    else if (l.m && small.matches) { const r = $(l.m).getBoundingClientRect(); y = scrollY + r.top - Math.max(16, (view - r.height) / 2); }   // phones show one item at a time
     else { const r = $(l.to).getBoundingClientRect(); y = scrollY + r.top - Math.max(l.to.length > 9 || !l.to.startsWith('#') ? 24 : 0, (view - r.height) / 2); }
     y = Math.max(0, y);
     if (lenis) lenis.scrollTo(y, { duration: l.hero != null ? 2.6 : Math.abs(y - scrollY) > innerHeight * 2 ? 1.9 : 1.4, easing: (t) => 1 - Math.pow(1 - t, 3.2) }); else scrollTo(0, y);

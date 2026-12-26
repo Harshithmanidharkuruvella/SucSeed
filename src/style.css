@@ -123,3 +123,17 @@ details{border-top:2px solid #4a5f59;padding-top:10px;margin-top:40px}summary{cu
 .india{grid-column:1/-1;padding:clamp(40px,4.6vw,80px) var(--g);display:grid;gap:14px}.india .lead{max-width:62em}
 .sources{font-size:16px;line-height:1.5;color:#c6d2ce;max-width:78em;margin:6px 0 20px}.sources li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:4px 32px;padding:9px 0}.sources a{color:#fff}
 @media (max-width:900px){.sources li{grid-template-columns:minmax(0,1fr)}}
+
+/* voice tour on phones: a compact bar, and the page keeps clear of it */
+@media (max-width:900px),(max-height:500px){
+ .touring .nav{transform:translateY(-100%);visibility:hidden}
+ .touring .b0 .btn{display:none}.touring .beat:nth-child(n){padding-top:24px;padding-bottom:calc(var(--dock,130px) + 24px)}.touring .end{padding-bottom:calc(var(--dock,130px) + 24px)}
+ .dock{padding-top:10px;padding-bottom:calc(4px + env(safe-area-inset-bottom))}.cap{font-size:16px;line-height:1.3;min-height:2.6em}.wave{display:none}
+ .ctl{gap:2px;margin-top:6px}.ctl>button:not(.btn){width:44px;height:44px}.ctl>button[data-a=prev]{margin-left:-12px}.ctl>button[data-a=close]{margin-right:-12px}
+ .where{flex:1;min-width:0;flex-flow:column nowrap;gap:0;margin:0 0 0 12px;font-size:15px;white-space:nowrap}.where span{font-size:14px}
+ .follow{min-height:44px;font-size:15px;white-space:nowrap;margin-inline:auto}.where:has(+ .follow:not([hidden])){display:none}
+}
+@media (max-height:500px) and (orientation:landscape){
+ .dock:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:20px;padding-top:6px}.ctl{margin:0}.segs{grid-column:1/-1}.segs button{height:16px;padding:6px 0}.where{display:none}
+ .beat{gap:12px;padding-top:70px}.b0 h1{font-size:34px}.b0 p{font-size:16px;line-height:1.35}.say{font-size:34px}.touring .b0 .by{display:none}
+}

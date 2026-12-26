@@ -66,7 +66,8 @@
    {
     "text": "In a McKinsey survey, 40% of the largest companies say they are scaling agents. One year ago, it was 27%.",
     "to": "#shift .cobalt",
-    "t": 13.47
+    "t": 13.47,
+    "m": "#shift .cobalt .giant"
    }
   ]
  },
@@ -90,12 +91,14 @@
    {
     "text": "That sounds good. But the whole job succeeds only 8% of the time.",
     "to": ".chartrow",
-    "t": 10.2
+    "t": 10.2,
+    "m": ".ends"
    },
    {
     "text": "This is why companies cannot simply trust an agent. They need control.",
     "to": ".chartrow",
-    "t": 15.41
+    "t": 15.41,
+    "m": ".ends"
    }
   ]
  },
@@ -121,31 +124,36 @@
     "text": "One. Is there a budget?",
     "to": "#gatelist",
     "act": "gates1",
-    "t": 7.87
+    "t": 7.87,
+    "m": "#gatelist button:nth-child(1)"
    },
    {
     "text": "Two. Did they measure the old way first?",
     "to": "#gatelist",
     "act": "gates2",
-    "t": 9.94
+    "t": 9.94,
+    "m": "#gatelist button:nth-child(2)"
    },
    {
     "text": "Three. Does it work in the real system?",
     "to": "#gatelist",
     "act": "gates3",
-    "t": 12.73
+    "t": 12.73,
+    "m": "#gatelist button:nth-child(3)"
    },
    {
     "text": "Four. Does it need less help each month?",
     "to": "#gatelist",
     "act": "gates4",
-    "t": 15.49
+    "t": 15.49,
+    "m": "#gatelist button:nth-child(4)"
    },
    {
     "text": "Five. Is the price agreed?",
     "to": "#gatelist",
     "act": "gates5",
-    "t": 18.25
+    "t": 18.25,
+    "m": "#gatelist button:nth-child(5)"
    },
    {
     "text": "The answer must be yes to at least four. And the price must always be agreed.",
@@ -160,12 +168,14 @@
    {
     "text": "The agent starts by only suggesting. Then it acts with approval.",
     "to": ".stairs",
-    "t": 28.49
+    "t": 28.49,
+    "m": ".stairs li:nth-child(2)"
    },
    {
     "text": "Then it works alone, on low-risk tasks.",
     "to": ".stairs",
-    "t": 33.27
+    "t": 33.27,
+    "m": ".stairs li:nth-child(4)"
    }
   ]
  },
@@ -183,7 +193,8 @@
    {
     "text": "Tools for building agents are hard to charge for. Monitoring tools are already being bought by big companies.",
     "to": ".layers",
-    "t": 4.78
+    "t": 4.78,
+    "m": ".layer:last-child"
    },
    {
     "text": "The best layer is this one. It decides what each agent is allowed to do.",
@@ -216,12 +227,14 @@
    {
     "text": "Customers run it on their own systems. That suits banks, because their data stays inside.",
     "to": "#pick .first dl",
-    "t": 7.99
+    "t": 7.99,
+    "m": "#pick .first dl div:nth-child(3)"
    },
    {
     "text": "There is one main worry. We do not know its revenue, so we must check that first.",
     "to": "#pick .first dl",
-    "t": 14.5
+    "t": 14.5,
+    "m": "#pick .first dl div:nth-child(4)"
    }
   ]
  },
@@ -239,17 +252,20 @@
    {
     "text": "One. An attacker tricks the agent.",
     "to": "#risks",
-    "t": 3.08
+    "t": 3.08,
+    "m": ".risks .risk:has(+ .risk + .risk)"
    },
    {
     "text": "Two. The agent makes a confident mistake.",
     "to": "#risks",
-    "t": 5.79
+    "t": 5.79,
+    "m": ".risks .risk + .risk:has(+ .risk)"
    },
    {
     "text": "Three. The cost runs out of control.",
     "to": "#risks",
-    "t": 9.0
+    "t": 9.0,
+    "m": ".risks .risk + .risk + .risk"
    },
    {
     "text": "The answer to all three is clear limits, set outside the AI model.",
@@ -277,7 +293,8 @@
    {
     "text": "But Portkey, which was closer to a single feature, sold for only $117 million.",
     "to": ".bars",
-    "t": 11.76
+    "t": 11.76,
+    "m": ".bars .small"
    }
   ]
  },

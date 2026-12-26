@@ -20,6 +20,7 @@ export function createTour({ scrollTo, acts, onLevel, still }) {
     <button type="button" data-a="close" aria-label="Close voice tour">${svg('close')}</button></div>
     <div class="segs">${sections.map((s, i) => `<button type="button" data-i="${i}" style="flex:${s.dur}" aria-label="${s.title}"><i></i></button>`).join('')}</div>`;
   document.body.append(dock);
+  new ResizeObserver(() => requestAnimationFrame(() => document.documentElement.style.setProperty('--dock', `${dock.offsetHeight}px`))).observe(dock);
   const cap = $('.cap', dock), main = $('.main', dock), name = $('.where b', dock), time = $('.where span', dock), follow = $('.follow', dock), wave = $('.wave', dock), bars = [...dock.querySelectorAll('.segs i')];
   const audio = new Audio(); audio.preload = 'auto';
   let cur = 0, line = -1, following = true, open = false, analyser = null, bins = null, ctx = null, level = 0, opener = null;
